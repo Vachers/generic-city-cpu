@@ -1,0 +1,7 @@
+# Everything here is pure-CPU and installs on Linux x86_64 with Python 3.12.
+# numba is the renderer's only hard dependency beyond numpy.
+numpy>=2.0
+numba>=0.60
+pillow>=10.0
+imageio>=2.34
+imageio-ffmpeg>=0.5
