@@ -4,7 +4,18 @@ A from-scratch, fully procedural city scene rendered entirely on the CPU by code
 no downloaded textures, no video models.  It is built as a general-purpose renderer and later can
 be re-themed (e.g. **Bursa 1900**: Ottoman streets, Ulu Cami-style domes, Uludağ backdrop).
 
-![towers at night](out/stills/S04_0.0.jpg)
+![towers across the river at night](docs/stills/S04_0.0.jpg)
+
+![boulevard at night](docs/preview.gif)
+
+[Watch the boulevard clip (docs/S03.mp4)](docs/S03.mp4)
+
+| | |
+| --- | --- |
+| ![dusk skyline](docs/stills/S01_0.0.jpg) | ![river at violet dusk](docs/stills/S02_0.0.jpg) |
+| ![boulevard at night](docs/stills/S03_0.0.jpg) | ![towers across the river](docs/stills/S04_0.0.jpg) |
+| ![boulevard in the rain](docs/stills/S05_0.0.jpg) | ![moon over the river](docs/stills/S06_0.0.jpg) |
+| ![morning](docs/stills/S07_0.0.jpg) | |
 
 ## How it works
 
@@ -45,10 +56,12 @@ python3 -m venv .venv
 The first run compiles numba kernels (~30-90 s once per source revision; kernels are cached in
 `cache/numba_*`).  Later runs reuse the cache.
 
-## Outputs in `out/`
+## Outputs
 
-- `out/stills/S01_0.0.jpg` ... `S07_0.0.jpg` — 960x540, 16 spp hero stills (one per shot).
-- `out/film/S03.mp4` — 5 s clip of the boulevard at night (640x360, 12 fps, 60 frames).
+- `docs/stills/S01_0.0.jpg` ... `S07_0.0.jpg` — 960x540, 16 spp hero stills (one per shot).
+- `docs/S03.mp4` — 5 s clip of the boulevard at night (640x360, 12 fps, 60 frames) and
+  `docs/preview.gif` as a quick in-page preview.
+- A fresh render writes to `out/` (ignored by git).
 
 ## Shots
 
