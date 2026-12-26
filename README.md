@@ -45,6 +45,11 @@ python3 -m venv .venv
 The first run compiles numba kernels (~30-90 s once per source revision; kernels are cached in
 `cache/numba_*`).  Later runs reuse the cache.
 
+## Outputs in `out/`
+
+- `out/stills/S01_0.0.jpg` ... `S07_0.0.jpg` — 960x540, 16 spp hero stills (one per shot).
+- `out/film/S03.mp4` — 5 s clip of the boulevard at night (640x360, 12 fps, 60 frames).
+
 ## Shots
 
 `S01` skyline at dusk, `S02` river at violet dusk, `S03` boulevard at night,
